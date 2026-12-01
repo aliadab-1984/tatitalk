@@ -1,0 +1,491 @@
+/* ========================================= TatiTalk - Classes Page ========================================= */
+.classes-page {
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* ========================================= HERO ========================================= */
+.classes-hero {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 25px;
+    margin-bottom: 25px;
+    background: linear-gradient(120deg, #b9e5ff, #d8f1ff);
+}
+
+.classes-hero-content {
+    min-height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 20px 35px;
+    box-sizing: border-box;
+}
+
+.classes-hero-kids {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.classes-hero-kids img {
+    width: 100%;
+    max-width: 500px;
+    height: 260px;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+.classes-hero-text {
+    flex: 1;
+    text-align: center;
+}
+
+.classes-english-title {
+    display: block;
+    color: #0875e8;
+    font-size: 35px;
+    font-weight: 900;
+    direction: ltr;
+    margin-bottom: 10px;
+}
+
+.classes-hero-text h1 {
+    font-size: 38px;
+    color: #092d8c;
+    margin: 10px 0;
+}
+
+.classes-hero-text p {
+    color: #16356d;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.classes-hero-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    background: #ffca05;
+    color: #092d8c;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.classes-hero-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* ========================================= CATEGORIES ========================================= */
+.classes-categories {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.category-button {
+    border: 1px solid #e1e7f7;
+    background: #f8f9ff;
+    color: #16356d;
+    padding: 13px 22px;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category-button:hover {
+    transform: translateY(-2px);
+    background: #e8f2ff;
+}
+
+.category-button.active {
+    background: #1684ed;
+    color: white;
+    border-color: #1684ed;
+}
+
+/* ========================================= MAIN LAYOUT ========================================= */
+.classes-layout {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+/* ========================================= SIDEBAR ========================================= */
+.classes-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.filter-box {
+    background: white;
+    border: 1px solid #e2e8f7;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(15, 50, 120, 0.06);
+}
+
+.filter-box h2 {
+    text-align: center;
+    padding: 18px 10px;
+    margin: 0;
+    color: #17366f;
+    font-size: 20px;
+    background: #f7f9ff;
+}
+
+.filter-section {
+    padding: 18px;
+    border-bottom: 1px solid #edf0f8;
+}
+
+.filter-section:last-child {
+    border-bottom: none;
+}
+
+.filter-section h3 {
+    color: #17366f;
+    margin: 0 0 15px;
+    font-size: 17px;
+}
+
+.filter-section label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 13px 0;
+    color: #344b72;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.filter-section input {
+    width: 18px;
+    height: 18px;
+    accent-color: #1684ed;
+    cursor: pointer;
+}
+
+/* ========================================= ADVERTISEMENT ========================================= */
+.classes-advertisement {
+    text-align: center;
+    padding: 25px 15px;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #f2e9ff, #e8ddff);
+    border: 1px solid #e4d4ff;
+    box-shadow: 0 3px 10px rgba(15, 50, 120, 0.06);
+}
+
+.ad-star {
+    font-size: 45px;
+}
+
+.classes-advertisement h3 {
+    color: #0875e8;
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.classes-advertisement p {
+    color: #18366f;
+    font-weight: bold;
+}
+
+.ad-highlight {
+    font-size: 19px;
+}
+
+.ad-decoration {
+    display: block;
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+/* ========================================= COURSE GRID ========================================= */
+.classes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* ========================================= COURSE CARD ========================================= */
+.class-card {
+    background: white;
+    border: 1px solid #e3e8f7;
+    border-radius: 23px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(15, 50, 120, 0.07);
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+}
+
+.class-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(15, 50, 120, 0.12);
+}
+
+/* IMAGE */
+.class-card-image {
+    height: 155px;
+    position: relative;
+    overflow: hidden;
+}
+
+.class-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.class-level {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 8px 15px;
+    border-radius: 15px;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.class-level.beginner {
+    background: #8b38df;
+}
+
+.class-level.intermediate {
+    background: #16b568;
+}
+
+.class-level.advanced {
+    background: #ff8a00;
+}
+
+/* CARD CONTENT */
+.class-card-content {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.class-card-content h3 {
+    color: #102f83;
+    font-size: 20px;
+    margin: 0 0 10px;
+    direction: ltr;
+}
+
+.class-card-content p {
+    color: #344b72;
+    font-size: 15px;
+    line-height: 1.7;
+    min-height: 48px;
+    margin: 0 0 12px;
+}
+
+.class-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    flex-wrap: wrap;
+    color: #526582;
+    font-size: 13px;
+    margin-top: auto;
+    margin-bottom: 12px;
+}
+
+.class-details-button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    background: #1684ed;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.class-details-button:hover {
+    background: #0867cf;
+}
+
+/* ========================================= WHY TATITALK ========================================= */
+.why-classes {
+    margin-top: 50px;
+    padding: 35px;
+    background: linear-gradient(135deg, #e9f5ff, #f7f0ff);
+    border-radius: 25px;
+    text-align: center;
+}
+
+.why-classes h2 {
+    color: #10368b;
+    font-size: 28px;
+}
+
+.why-classes p {
+    max-width: 850px;
+    margin: 20px auto 0;
+    color: #344b72;
+    font-size: 18px;
+    line-height: 2;
+}
+
+/* ========================================= RESPONSIVE ========================================= */
+@media (max-width: 1100px) {
+    .classes-layout {
+        grid-template-columns: 210px minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .classes-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .classes-hero-text h1 {
+        font-size: 30px;
+    }
+
+    .classes-english-title {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    .classes-page {
+        padding: 12px;
+    }
+
+    .classes-hero-content {
+        flex-direction: column;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .classes-hero-kids {
+        width: 100%;
+    }
+
+    .classes-hero-kids img {
+        height: 220px;
+    }
+
+    .classes-hero-text h1 {
+        font-size: 27px;
+    }
+
+    .classes-english-title {
+        font-size: 26px;
+    }
+
+    .classes-hero-text p {
+        font-size: 16px;
+    }
+
+    .classes-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .classes-sidebar {
+        order: 2;
+    }
+
+    .classes-grid {
+        order: 1;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .class-card-image {
+        height: 130px;
+    }
+
+    .class-card-content {
+        padding: 12px;
+    }
+
+    .class-card-content h3 {
+        font-size: 17px;
+    }
+
+    .class-card-content p {
+        font-size: 13px;
+    }
+
+    .class-meta {
+        font-size: 12px;
+    }
+
+    .class-details-button {
+        font-size: 14px;
+    }
+
+    .classes-categories {
+        justify-content: flex-start;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        padding-bottom: 10px;
+    }
+
+    .category-button {
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 480px) {
+    .classes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .class-card-image {
+        height: 190px;
+    }
+
+    .classes-hero-kids img {
+        height: 180px;
+    }
+
+    .why-classes {
+        padding: 25px 15px;
+    }
+
+    .why-classes h2 {
+        font-size: 23px;
+    }
+
+    .why-classes p {
+        font-size: 15px;
+    }
+}
+/* =====================================
+   Classes Page Header - Logo Fix
+===================================== */
+
+.site-header .header-logo img {
+    width: 150px;
+    max-width: 150px;
+    height: auto;
+    object-fit: contain;
+}
