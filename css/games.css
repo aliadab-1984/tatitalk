@@ -1,0 +1,147 @@
+/* ===================================== Tatitalk - Games Page ===================================== */
+.games-page {
+    max-width: 1000px;
+    margin: 35px auto 70px;
+    padding: 0 25px;
+}
+
+/* بنر بالای صفحه */
+.games-hero {
+    width: 100%;
+    max-width: none;
+    margin: 25px 0 35px;
+    border-radius: 0;
+    overflow: hidden;
+}
+
+.games-hero img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
+/* لیست بازی‌ها */
+.games-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+/* کارت بازی */
+.game-card {
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 7px 25px rgba(0, 0, 0, 0.08);
+    border: 1px solid #edf0f7;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* تصویر کارت */
+.game-image {
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    font-size: 35px;
+}
+
+.memory-game .game-image {
+    background: linear-gradient(135deg, #e2f8e8, #c9f0d5);
+}
+
+.matching-game .game-image {
+    background: linear-gradient(135deg, #fff0df, #ffe2c5);
+}
+
+/* متن کارت */
+.game-info {
+    padding: 25px;
+    text-align: center;
+}
+
+.game-info h2 {
+    color: #081c9a;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.game-info p {
+    color: #666;
+    font-size: 15px;
+    line-height: 2;
+    min-height: 60px;
+    margin-bottom: 22px;
+}
+
+/* دکمه خرید */
+.buy-game {
+    display: inline-block;
+    background: #ff1680;
+    color: white;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.buy-game:hover {
+    background: #d90068;
+    transform: scale(1.05);
+}
+
+/* موبایل و تبلت */
+@media (max-width: 768px) {
+    .games-page {
+        padding: 0 15px;
+    }
+
+    .games-hero {
+        padding: 0;
+        margin-top: 10px;
+        margin-bottom: 15px;
+    }
+
+    .games-hero h1 {
+        font-size: 26px;
+    }
+
+    .games-hero p {
+        font-size: 15px;
+    }
+
+    .games-list {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .game-image {
+        min-height: 160px;
+    }
+}
+
+.games-page {
+    margin-top: 5px;
+}
+
+.games-hero {
+    margin-top: 0 !important;
+    margin-bottom: 5px !important;
+    padding: 0 !important;
+}
+
+.games-hero img {
+    display: block;
+    margin: 0;
+}

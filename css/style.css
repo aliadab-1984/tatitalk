@@ -1436,4 +1436,14 @@ body {
     width: 85px;
     height: 85px;
     object-fit: contain;
+    mix-blend-mode: screen;
+    filter: saturate(1.5)contrast(1.2);
+}
+.games-card .blue-button {
+    margin-top: 12px;
+}
+/* نمایش کارت نظرات در تمام عرض */
+.review-card {
+    grid-column: 1 / -1;
+    width: 100%;
 }

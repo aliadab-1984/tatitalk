@@ -1,0 +1,90 @@
+/* بخش معرفی بازی */
+.game-detail-hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 35px auto 50px;
+    padding: 30px 25px;
+}
+
+/* تصویر بازی */
+.detail-image {
+    flex: 0 0 45%;
+    max-width: 450px;
+}
+
+.detail-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    display: block;
+    border-radius: 20px;
+}
+
+/* متن معرفی */
+.detail-intro {
+    flex: 1;
+}
+
+/* نمایش در موبایل */
+@media (max-width: 768px) {
+    .game-detail-hero {
+        flex-direction: column;
+        margin-top: 25px;
+        padding: 20px;
+    }
+
+    .detail-image {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .detail-image img {
+        height: 300px;
+    }
+}
+
+/* دکمه افزودن به سبد خرید */
+.add-to-cart {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 15px 35px;
+    min-width: 230px;
+
+    background: linear-gradient(135deg, #0645d8, #081c9a);
+    color: #fff;
+
+    border: none;
+    border-radius: 16px;
+
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(6, 69, 216, 0.25);
+
+    transition: all 0.3s ease;
+}
+
+.add-to-cart:hover {
+    background: linear-gradient(135deg, #ff1680, #e60068);
+    transform: translateY(-3px);
+    box-shadow: 0 9px 20px rgba(255, 22, 128, 0.25);
+}
+
+.add-to-cart:active {
+    transform: scale(0.97);
+}
+
+/* توضیح زیر دکمه */
+.purchase-note {
+    margin-top: 15px;
+    color: #64748b;
+    font-size: 13px;
+}
