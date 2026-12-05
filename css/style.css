@@ -606,6 +606,14 @@ img {
     background: #3478c8;
     transform: scale(1.1);
 }
+/* وسط‌چین کردن دکمه کلاس‌ها و بازی‌های آموزشی */
+
+.classes-card .blue-button,
+.games-card .blue-button {
+    display: block;
+    width: fit-content;
+    margin: 15px auto 0;
+}
 
 /* =========================
    یادداشتی از من
@@ -1025,6 +1033,9 @@ img {
 
     .feature-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .feature-grid .games-card {
+        grid-column: 1 / -1;
     }
     #about {
         grid-template-columns: 
@@ -1446,4 +1457,7 @@ body {
 .review-card {
     grid-column: 1 / -1;
     width: 100%;
+}
+.games-card .blue-button {
+    margin-top: 25px;
 }

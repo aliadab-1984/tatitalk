@@ -1,12 +1,29 @@
+/* =================================
+   صفحه جزئیات بازی حافظه
+================================= */
+
+/* محدوده اصلی صفحه */
+.game-details-page {
+    width: calc(100% - 40px);
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
 /* بخش معرفی بازی */
 .game-detail-hero {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 40px;
-    max-width: 1100px;
-    margin: 35px auto 50px;
-    padding: 30px 25px;
+
+    width: 100%;
+    margin: 35px auto 30px;
+    padding: 30px;
+
+    background: linear-gradient(135deg, #e4f2ff, #dceeff);
+    border: 1px solid #c2ddff;
+    border-radius: 22px;
+    box-sizing: border-box;
 }
 
 /* تصویر بازی */
@@ -17,7 +34,7 @@
 
 .detail-image img {
     width: 100%;
-    height: 350px;
+    height: 320px;
     object-fit: contain;
     display: block;
     border-radius: 20px;
@@ -26,14 +43,221 @@
 /* متن معرفی */
 .detail-intro {
     flex: 1;
+    text-align: right;
 }
 
-/* نمایش در موبایل */
+.detail-intro h1 {
+    color: #081c9a;
+    margin: 12px 0;
+}
+
+.detail-intro h3 {
+    color: #0645d8;
+}
+
+.detail-intro p {
+    font-size: 14px;
+    line-height: 2.1;
+    color: #475569;
+}
+
+.game-label {
+    display: inline-block;
+    background: #fff;
+    color: #0645d8;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* اطلاعات بازی */
+.game-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.meta-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    background: #fff;
+    border-radius: 14px;
+    padding: 12px;
+    flex: 1;
+    min-width: 85px;
+    text-align: center;
+}
+
+/* بخش توضیحات و خرید */
+.game-content-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 25px;
+
+    width: 100%;
+    margin: 0 auto 35px;
+    align-items: stretch;
+}
+
+/* ظاهر مشترک کارت‌ها */
+.card-box {
+    padding: 25px;
+    border-radius: 22px;
+    box-sizing: border-box;
+    box-shadow: 0 5px 18px rgba(8, 28, 154, 0.08);
+}
+
+/* کارت درباره بازی */
+.game-description {
+    background: linear-gradient(135deg, #f0f8ff, #e7f1ff);
+    border: 1px solid #cfe2ff;
+}
+
+.game-description h2 {
+    color: #081c9a;
+    margin-bottom: 18px;
+}
+
+.game-description p {
+    font-size: 14px;
+    line-height: 2.2;
+    color: #475569;
+    text-align: justify;
+}
+
+.game-description h3 {
+    color: #0645d8;
+    margin-top: 22px;
+}
+
+/* فهرست مهارت‌ها */
+.skill-list {
+    list-style: none;
+    padding: 0;
+    line-height: 2.5;
+    font-size: 13px;
+}
+
+/* کارت خرید */
+.game-purchase {
+    background: linear-gradient(135deg, #fff1f7, #ffe6f0);
+    border: 1px solid #ffd0e4;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.purchase-star {
+    font-size: 35px;
+}
+
+.game-purchase h2 {
+    color: #081c9a;
+    font-size: 19px;
+}
+
+.game-purchase p {
+    font-size: 13px;
+    line-height: 2;
+    color: #475569;
+}
+
+.price-area {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+/* دکمه خرید */
+.add-to-cart {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 25px;
+    min-width: 220px;
+
+    background: linear-gradient(135deg, #0645d8, #081c9a);
+    color: #fff;
+    border: none;
+    border-radius: 14px;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+
+    box-shadow: 0 6px 15px rgba(6, 69, 216, 0.2);
+    transition: all 0.3s ease;
+}
+
+.add-to-cart:hover {
+    background: linear-gradient(135deg, #081c9a, #042b80);
+    transform: translateY(-3px);
+}
+
+.add-to-cart:active {
+    transform: scale(0.97);
+}
+
+.purchase-note {
+    margin-top: 15px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* بخش کیان و دیانا */
+.game-characters {
+    width: 100%;
+    margin: 0 auto 35px;
+    padding: 30px;
+    box-sizing: border-box;
+    border-radius: 22px;
+    background: linear-gradient(135deg, #fff1f7, #ffe6f0);
+    border: 1px solid #ffd0e4;
+    text-align: center;
+}
+
+.characters-text h2 {
+    color: #081c9a;
+}
+
+.characters-text p {
+    font-size: 14px;
+    line-height: 2;
+    color: #475569;
+}
+
+/* تبلت */
+@media (max-width: 900px) {
+    .game-content-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .game-detail-hero {
+        gap: 20px;
+    }
+}
+
+/* موبایل */
 @media (max-width: 768px) {
+    .game-details-page {
+        width: calc(100% - 24px);
+    }
+
     .game-detail-hero {
         flex-direction: column;
-        margin-top: 25px;
+        margin-top: 22px;
         padding: 20px;
+        gap: 15px;
     }
 
     .detail-image {
@@ -42,49 +266,27 @@
     }
 
     .detail-image img {
-        height: 300px;
+        height: 260px;
     }
-}
 
-/* دکمه افزودن به سبد خرید */
-.add-to-cart {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
+    .detail-intro {
+        width: 100%;
+    }
 
-    padding: 15px 35px;
-    min-width: 230px;
+    .game-content-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
 
-    background: linear-gradient(135deg, #0645d8, #081c9a);
-    color: #fff;
+    .card-box {
+        padding: 20px;
+    }
 
-    border: none;
-    border-radius: 16px;
+    .game-meta {
+        gap: 8px;
+    }
 
-    font-family: inherit;
-    font-size: 17px;
-    font-weight: bold;
-
-    cursor: pointer;
-    box-shadow: 0 6px 15px rgba(6, 69, 216, 0.25);
-
-    transition: all 0.3s ease;
-}
-
-.add-to-cart:hover {
-    background: linear-gradient(135deg, #ff1680, #e60068);
-    transform: translateY(-3px);
-    box-shadow: 0 9px 20px rgba(255, 22, 128, 0.25);
-}
-
-.add-to-cart:active {
-    transform: scale(0.97);
-}
-
-/* توضیح زیر دکمه */
-.purchase-note {
-    margin-top: 15px;
-    color: #64748b;
-    font-size: 13px;
+    .game-characters {
+        padding: 22px 15px;
+    }
 }

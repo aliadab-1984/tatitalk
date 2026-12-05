@@ -86,7 +86,7 @@
 /* دکمه خرید */
 .buy-game {
     display: inline-block;
-    background: #ff1680;
+    background: #0785f7;
     color: white;
     text-decoration: none;
     padding: 12px 30px;
@@ -97,7 +97,7 @@
 }
 
 .buy-game:hover {
-    background: #d90068;
+    background: #0785f7;
     transform: scale(1.05);
 }
 
@@ -144,4 +144,11 @@
 .games-hero img {
     display: block;
     margin: 0;
+}
+.buy-game {
+    transition: background-color 0.3s ease;
+}
+
+.buy-game:hover {
+    background-color: #063b91;
 }
